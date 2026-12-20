@@ -1,1 +1,38 @@
+site_name: Synthetic Cognitive Personas
+site_description: A modular library of Markdown AI personas using Big Five (OCEAN) psychometric weights.
 
+theme:
+  name: material
+  features:
+    - content.code.copy        # Adds a one-click Copy button to every code box
+    - navigation.sections      # Organizes your sidebar cleanly
+    - search.suggest           # Instant search bar
+  palette:
+    # Automatic light/dark mode toggle
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition                 # Enables callout boxes for notes/warnings
+  - pymdownx.superfences       # Enables nested code blocks
+  - pymdownx.tabbed:
+      alternate_style: true    # Enables "Notes" vs "Copyable Prompt" tabs
+
+nav:
+  - Home: index.md
+  - Usage Guide: guide.md
+  - Core Templates:
+      - Evaluator: templates/evaluator.md
+      - Simulant: templates/simulant.md
+      - Generator: templates/generator.md
+      - Synthesizer: templates/synthesizer.md
+      - Architect: templates/architect.md
+      - Instructor: templates/instructor.md
