@@ -37,4 +37,4 @@ nav:
       - Architect: templates/architect.md
       - Instructor: templates/instructor.md
   - Applied Personas:
-      - Food Service Worker: applied-personas/food-service-worker.md
+      - Food Service Worker: /docs/applied-personas/food-service-worker.md
