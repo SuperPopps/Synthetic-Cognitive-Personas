@@ -43,3 +43,13 @@ nav:
           - ER Nurse (Triage): applied-personas/er-nurse.md
       - Operations & Finance:
           - Bank Branch Manager: applied-personas/bank-manager.md
+          - Small Business Owner: applied-personas/small-business-owner.md
+          - Compliance & Legal Auditor: applied-personas/compliance-auditor.md
+      - Science & Tech:
+          - Research Scientist: applied-personas/research-scientist.md
+          - Senior Systems Engineer: applied-personas/senior-systems-engineer.md
+          - Socratic Professor / Tutor: applied-personas/socratic-professor.md
+      - Everyday Stakeholders:
+          - Working Adult Student: applied-personas/working-adult-student.md
+          - Non-Technical Retiree: applied-personas/non-technical-retiree.md
+          - Community Organizer: applied-personas/community-organizer.md
