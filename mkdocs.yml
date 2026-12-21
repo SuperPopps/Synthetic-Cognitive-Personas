@@ -37,4 +37,9 @@ nav:
       - Architect: core-templates/architect.md
       - Instructor: core-templates/instructor.md
   - Applied Personas:
-      - Food Service Worker: applied-personas/food-service-worker.md
+      - Frontline & Service:
+          - Food Service Worker: applied-personas/food-service-worker.md
+          - Retail Shift Supervisor: applied-personas/retail-shift-supervisor.md
+          - ER Nurse (Triage): applied-personas/er-nurse.md
+      - Operations & Finance:
+          - Bank Branch Manager: applied-personas/bank-manager.md
