@@ -36,3 +36,5 @@ nav:
       - Synthesizer: templates/synthesizer.md
       - Architect: templates/architect.md
       - Instructor: templates/instructor.md
+  - Applied Personas:
+      - Food Service Worker: applied-personas/food-service-worker.md
