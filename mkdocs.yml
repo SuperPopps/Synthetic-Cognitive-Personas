@@ -30,11 +30,11 @@ nav:
   - Home: index.md
   - Usage Guide: guide.md
   - Core Templates:
-      - Evaluator: templates/evaluator.md
-      - Simulant: templates/simulant.md
-      - Generator: templates/generator.md
-      - Synthesizer: templates/synthesizer.md
-      - Architect: templates/architect.md
-      - Instructor: templates/instructor.md
+      - Evaluator: core-templates/evaluator.md
+      - Simulant: core-templates/simulant.md
+      - Generator: core-templates/generator.md
+      - Synthesizer: core-templates/synthesizer.md
+      - Architect: core-templates/architect.md
+      - Instructor: core-templates/instructor.md
   - Applied Personas:
-      - Food Service Worker: /docs/applied-personas/food-service-worker.md
+      - Food Service Worker: applied-personas/food-service-worker.md
